@@ -11,7 +11,7 @@ const playlist = [
 
 const audio = document.getElementById('background-audio');
 const logo = document.getElementById('logo-audio-toggle');
-const STORAGE_KEY = 'cc-music'; // Added to access music through tabs.
+const STORAGE_KEY = 'cc-music'; // Added to access music through pages in this tab.
 
 // let shuffled = [...playlist];
 // let current = 0;

@@ -14,3 +14,15 @@ These tracks are used under the [Pixabay Music License](https://pixabay.com/serv
 - "Voi che sapete (Mozart)" by Anneliese von Koenig
 
 All music is free for commercial use and attribution is not required, but artists are credited here as a courtesy.
+
+
+## Background Image
+old-paper.jpg: procedurally generated with code written with help from Claude (Anthropic).
+
+## Team Projects
+Fish Impeller poster: Caden Gates, Ian Codding II, Tim Johnson, and Alex Studebaker.
+
+## Software
+Site search uses Lunr.js.
+
+See also the license.

@@ -1,14 +1,24 @@
-Copyright © 2025 Ian Codding II  
-All rights reserved.
+Copyright © 2025–2026 Ian Codding II
+All rights reserved, except as noted below.
 
-This website and its contents — including all HTML, CSS, JavaScript code, and 
-original images — are the intellectual property of Ian Codding II.
+The original text, code, and images that Ian Codding II created for this website
+are his intellectual property. They may not be reproduced, modified, or
+distributed without written permission, except as allowed by law or by
+GitHub's Terms of Service.
 
-Unauthorized use, reproduction, modification, or distribution of any part of this 
-site is strictly prohibited without written permission.
+This notice does not claim rights to material belonging to others, including:
 
-The music used on this site is sourced from [Pixabay Music](https://pixabay.com/music/) 
-and is used under Pixabay’s Content License. 
-The music is not owned by Ian Codding II and is credited to the original artists.
+- Music: sourced from Pixabay (https://pixabay.com/music/) and used under the
+  Pixabay Content License (https://pixabay.com/service/license-summary/).
+  Rights remain with their respective owners.
+- Team projects: work created with others, including the Fish Impeller poster
+  by Caden Gates, Ian Codding II, Tim Johnson, and Alex Studebaker. Rights
+  remain with their respective contributors or owners.
+- Product images, names, logos, and trademarks, including the CreekStone pump
+  shown in the Fish Impeller poster. These belong to their respective owners.
+- Third-party software, such as Lunr.js, which is under its own license.
 
-For licensing inquiries, contact: icodding@nic.edu
+Some code and the background image were created with AI assistance
+(Claude, by Anthropic).
+
+For licensing inquiries, contact: iancodding2@gmail.com
