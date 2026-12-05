@@ -513,3 +513,16 @@ footer {
   font-size: 0.9rem;
   text-align: left;
 }
+
+/* Parchment background */
+body {
+  background: url('../image/old-paper.jpg') #e4c594;
+  background-attachment: fixed;
+}
+
+/* Shadow under the header */
+.topbar {
+  position: relative;
+  z-index: 30;
+  box-shadow: 0 4px 14px rgba(60, 40, 25, .35);
+}
