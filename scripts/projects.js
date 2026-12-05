@@ -1,10 +1,49 @@
 document.addEventListener('DOMContentLoaded', () => {
   const projects = [
     {
+      title: 'LC-3 Klondike Solitaire',
+      description: 'A fully playable Klondike Solitaire game written in LC-3 assembly for CS-155.',
+      status: 'completed',
+      updates: [
+        'Presented as my CS-155 final project and finished the following week.'
+      ]
+    },
+    {
+      title: 'LC-3 Assembly Programs',
+      description: 'Smaller CS-155 programs: a recursive Fibonacci calculator, a custom TRAP x40 Getline handler, a MaxMin array program and string processing.',
+      status: 'completed',
+      updates: [
+        'Completed for CS-155.'
+      ]
+    },
+    {
+      title: 'Centipede Game',
+      description: 'A Centipede game built as a group final project for CS-151.',
+      status: 'completed',
+      updates: [
+        'Presented the final program with my team.'
+      ]
+    },
+    {
+      title: 'Battleship Game',
+      description: 'A Battleship game built as a group project for CS-150.',
+      status: 'completed',
+      updates: [
+        'Completed as a group.'
+      ]
+    },
+    {
+      title: 'Pasta Pratt Truss Bridge',
+      description: 'A Pratt truss bridge made of pasta, a team project for ENGR 130.',
+      status: 'completed',
+      updates: [
+        'Produced a comparative report and presentation.'
+      ]
+    },
+    {
       title: '3D Modeling',
       description: 'Creating detailed 3D models for games and animations using Blender.',
       status: 'in-progress',
-      thumbnail: 'assets/images/project1.jpg',
       lastUpdated: '2025-07-18',
       updates: [
         '2025-07-18: Started brainstorming posible game setups for implementation.'
@@ -25,7 +64,6 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Coding & Problem Solving',
       description: 'Building web apps and solving algorithmic challenges with JavaScript.',
       status: 'in-progress',
-      thumbnail: 'assets/images/project3.jpg',
       lastUpdated: '2025-06-10',
       updates: [
         '2025-07-10: Implemented new feature for web app.',
@@ -62,11 +100,13 @@ document.addEventListener('DOMContentLoaded', () => {
     const card = document.createElement('div');
     card.classList.add('project-card');
     card.innerHTML = `
-      <img src="${project.thumbnail}" alt="${project.title} thumbnail">
+      ${project.thumbnail
+        ? `<img src="${project.thumbnail}" alt="${project.title} thumbnail">`
+        : `<div class="thumbnail-placeholder" aria-hidden="true">${project.title}</div>`}
       <h2>${project.title}</h2>
       <span class="status-badge ${project.status}">${project.status.replace('-', ' ')}</span>
       <p>${project.description}</p>
-      <p class="update-log">Last Updated: ${project.lastUpdated}</p>
+      ${project.lastUpdated ? `<p class="update-log">Last Updated: ${project.lastUpdated}</p>` : ''}
       <button class="read-more" data-title="${project.title}">Read More</button>
     `;
     projectGrid.appendChild(card);

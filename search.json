@@ -1,5 +1,6 @@
 ---
 layout: null
+search_exclude: true
 ---
 [
 {% assign pages = site.pages | where_exp: "page", "page.search_exclude != true" %}

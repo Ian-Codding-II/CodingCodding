@@ -364,7 +364,9 @@ main {
 
   /* Reorder topbar for hamburger to be leftmost */
   .topbar {
+    position: relative; /* The dropdown is positioned against the whole bar */
     flex-direction: row;
+    align-items: center;
     gap: 5px;
     padding: 8px 10px;
   }
@@ -372,10 +374,30 @@ main {
   .logo-title-nav {
     flex-direction: row;
     align-items: center;
+    flex: 1;
+    min-width: 0; /* Let the title shrink instead of pushing search off screen */
+  }
+
+  .logo-title {
+    min-width: 0;
+  }
+
+  .logo {
+    flex-shrink: 0;
+  }
+
+  .title-nav {
+    min-width: 0;
+  }
+
+  .site-name {
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   .nav-container {
     order: -1; /* Move hamburger to the left */
+    position: static;
   }
 
   /* Hide navigation links and show hamburger */
@@ -385,11 +407,17 @@ main {
     position: absolute;
     top: 100%;
     left: 0;
+    right: 0;
+    height: calc(100vh - 100%); /* Fallback for older browsers */
+    height: calc(100dvh - 100%); /* Rest of the screen below the bar */
+    box-sizing: border-box;
+    overflow-y: auto;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 24px;
     background-color: #ac792a;
-    width: 100%;
-    padding: 10px;
-    border-bottom: 2px solid #5e4434;
-    z-index: 10;
+    padding: 32px 10px;
+    z-index: 20;
   }
 
   .nav-container .main-nav.active {
@@ -398,6 +426,7 @@ main {
 
   .main-nav a {
     padding: 8px 0;
+    font-size: 1.4rem;
   }
 
   .nav-container .hamburger {
@@ -405,7 +434,8 @@ main {
   }
 
   .searchbar-container {
-    max-width: 100%;
+    min-width: 0;
+    max-width: none;
     margin-left: 0;
   }
 
@@ -419,7 +449,7 @@ main {
     display: flex !important;
     width: 36px;
     height: 36px;
-    margin-left: 4px;
+    flex-shrink: 0;
   }
 
   .searchbar-container .searchbar-icon svg {
@@ -432,6 +462,46 @@ main {
   }
 
   .project-card img {
+    height: 120px;
+  }
+}
+
+/* Search results page */
+#search-box {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 500px;
+  padding: 10px;
+  font: inherit;
+  font-size: 1rem;
+  color: #5e4434;
+  background-color: #f5e6c8;
+  border: 2px solid #ac792a;
+  border-radius: 5px;
+}
+
+/* Home and About text */
+section {
+  max-width: 700px;
+  line-height: 1.5;
+}
+
+/* Card without a picture */
+.thumbnail-placeholder {
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  background-color: #d4b07c;
+  color: #5e4434;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .thumbnail-placeholder {
     height: 120px;
   }
 }
